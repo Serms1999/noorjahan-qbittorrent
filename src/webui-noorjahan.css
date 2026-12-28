@@ -63,15 +63,15 @@
 }
 
 :root.dark {
-    --vg-canvas: #0E1110;
-    --vg-card: #161B1A;
-    --vg-line2: #1F2624;
+    --vg-canvas: #111110;
+    --vg-card: #191918;
+    --vg-line2: #222120;
     --vg-chunk: #1E4F48;
     --vg-groove: rgba(255, 255, 255, 0.06);
 
     --color-accent-blue: #52C3AF;
     --color-accent-blue-hover: #6FD0BE;
-    --color-accent-blue-soft: #1B2E2B;
+    --color-accent-blue-soft: #2C2B29;
     --color-text-blue: #6FD0BE;
     --color-text-orange: #E2B653;
     --color-text-red: #F27A64;
@@ -81,17 +81,17 @@
     --color-text-muted: #8A847A;
     --color-text-disabled: #4E5451;
 
-    --color-background-primary: #161B1A;
+    --color-background-primary: #191918;
     --color-background-blue: #52C3AF;
-    --color-background-popup: #1C2220;
-    --color-background-default: #161B1A;
-    --color-background-secondary: #1C2220;
+    --color-background-popup: #201F1E;
+    --color-background-default: #191918;
+    --color-background-secondary: #201F1E;
     --color-background-hover: rgba(255, 255, 255, 0.05);
-    --color-background-selected: rgba(82, 195, 175, 0.15);
+    --color-background-selected: rgba(255, 255, 255, 0.07);
 
     --color-border-blue: #52C3AF;
-    --color-border-default: #262E2C;
-    --color-border-strong: #36403D;
+    --color-border-default: #2B2A28;
+    --color-border-strong: #3B3937;
 
     --qbt-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
     --qbt-shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
